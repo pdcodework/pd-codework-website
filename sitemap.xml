@@ -5,66 +5,66 @@
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
 
-  <!-- 1. Home Page -->
+  <!-- 1. Home Page (Pan-India Agency Hub) -->
   <url>
     <loc>https://pdcodework.vercel.app/</loc>
-    <lastmod>2026-09-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://pdcodework.vercel.app/images/hero-founder.png</image:loc>
-      <image:title>PD CODEWORK — Software &amp; Website Development</image:title>
-      <image:caption>Modern Web &amp; Mobile App Development Agency Pune &amp; Ahilyanagar</image:caption>
+      <image:title>PD CODEWORK — Web, Mobile App, ERP &amp; AI Software Agency India</image:title>
+      <image:caption>Custom Website Development, Mobile Apps, Manufacturing ERP, SEO &amp; AI Automation across All India</image:caption>
     </image:image>
   </url>
 
   <!-- 2. Services Page -->
   <url>
-    <loc>https://pdcodework.vercel.app/services.html</loc>
-    <lastmod>2026-09-03</lastmod>
+    <loc>https://pdcodework.vercel.app/services</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdcodework.vercel.app/images/project-erp.jpg</image:loc>
-      <image:title>PD CODEWORK Digital Solutions &amp; Software Services</image:title>
-      <image:caption>Website Development, Android &amp; iOS Apps, Manufacturing ERP, SEO, E-Commerce, and AI Automation</image:caption>
+      <image:title>PD CODEWORK Digital Solutions &amp; Software Services India</image:title>
+      <image:caption>Website Development, Android &amp; iOS Apps, Manufacturing ERP, SEO, E-Commerce, and AI Automation across India</image:caption>
     </image:image>
   </url>
 
   <!-- 3. Portfolio & Projects Page -->
   <url>
-    <loc>https://pdcodework.vercel.app/projects.html</loc>
-    <lastmod>2026-09-03</lastmod>
+    <loc>https://pdcodework.vercel.app/projects</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://pdcodework.vercel.app/images/project-restaurant.jpg</image:loc>
-      <image:title>PD CODEWORK Case Studies &amp; Project Portfolio</image:title>
+      <image:title>PD CODEWORK Case Studies &amp; Client Portfolio India</image:title>
     </image:image>
   </url>
 
   <!-- 4. About Us Page -->
   <url>
-    <loc>https://pdcodework.vercel.app/about.html</loc>
-    <lastmod>2026-09-03</lastmod>
+    <loc>https://pdcodework.vercel.app/about</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://pdcodework.vercel.app/images/hero-founder.png</image:loc>
-      <image:title>About PD CODEWORK &amp; Leadership</image:title>
+      <image:title>About PD CODEWORK — Pan-India Software Engineering Partner</image:title>
     </image:image>
   </url>
 
   <!-- 5. Contact & Consultation Page -->
   <url>
-    <loc>https://pdcodework.vercel.app/contact.html</loc>
-    <lastmod>2026-09-03</lastmod>
+    <loc>https://pdcodework.vercel.app/contact</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://pdcodework.vercel.app/images/logo.png</image:loc>
-      <image:title>Contact PD CODEWORK Software &amp; Tech Team</image:title>
-      <image:caption>Direct Developer Collaboration in Pune &amp; Ahilyanagar</image:caption>
+      <image:title>Contact PD CODEWORK — Hire Developers Anywhere in India</image:title>
+      <image:caption>Direct Developer Collaboration across Mumbai, Delhi NCR, Bengaluru, Pune, Hyderabad, Chennai &amp; All India</image:caption>
     </image:image>
   </url>
 

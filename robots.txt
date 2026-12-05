@@ -1,5 +1,24 @@
 User-agent: *
 Allow: /
 
-# Direct Sitemap Indexing for Google & Search Bots
+# Allow major AI & Search Crawlers (AEO / GEO)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+# Direct Sitemap Indexing for Google, Bing & AI Search Bots
 Sitemap: https://pdcodework.vercel.app/sitemap.xml
