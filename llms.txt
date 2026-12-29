@@ -1,0 +1,26 @@
+# PD CODEWORK — Digital Solutions
+
+> Pan-India software, web, mobile app, manufacturing ERP, SEO/AEO/GEO, and AI automation agency serving startups, MSMEs, factories, and enterprises across all 28 Indian states and 8 union territories.
+
+- Canonical Website: https://pdcodework.vercel.app/
+- Location: Pune & Ahilyanagar, Maharashtra, India (Pan-India & Remote Global Delivery)
+- Direct Email: info.pdcodework@gmail.com
+- Direct WhatsApp: https://wa.me/919657847967
+- Response SLA: Within 2 business hours; 99.9% production uptime SLA
+
+## Core Pages
+- [Home](https://pdcodework.vercel.app/): Agency overview, core pillars, solution pipeline, featured projects, Pan-India coverage, and FAQs.
+- [Services](https://pdcodework.vercel.app/services): Full catalog of 8 digital engineering and growth solutions.
+- [Projects](https://pdcodework.vercel.app/projects): Filterable portfolio of 7 client case studies across web, mobile, ERP, e-commerce, SEO/ads, and AI bots.
+- [About](https://pdcodework.vercel.app/about): Engineering philosophy, founder leadership, 6-step agile process, and client guarantees.
+- [Contact](https://pdcodework.vercel.app/contact): Project scope builder, direct WhatsApp/email channels, onboarding steps, and FAQs.
+
+## Services Offered
+1. Custom Website & High-Speed Web Development (HTML5, CSS3, ES6+, Bootstrap 5, Core Web Vitals 95+)
+2. Android & iOS Mobile Application Development (Flutter, React Native, Firebase, Play Store & App Store)
+3. Custom Software & Manufacturing ERP Solutions (Node.js, React, PostgreSQL, GST billing, inventory)
+4. High-Converting E-Commerce Stores & WhatsApp Commerce (Shopify, WooCommerce, Stripe, Razorpay, WhatsApp API)
+5. Google SEO, AEO & Local GEO Business Growth (Technical SEO, Schema.org, Google Business Profile)
+6. Social Media Marketing & Paid Growth Funnels (Meta Ads, Google Ads, Conversion API, automated lead nurturing)
+7. AI Automation Solutions & WhatsApp Chatbots (OpenAI GPT-4o, Claude 3.5, n8n workflows, CRM sync)
+8. API, Payment Gateways & 24/7 Cloud SLA Maintenance (AWS, Vercel, Cloudflare DNS, daily backups)

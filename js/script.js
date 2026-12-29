@@ -312,15 +312,18 @@ document.addEventListener('DOMContentLoaded', () => {
   };
 
 
-  const serviceModalElement = document.getElementById('serviceDetailModal');
+  const serviceModalElement = document.getElementById('serviceDetailModal') || document.getElementById('serviceModal');
   if (serviceModalElement) {
     serviceModalElement.addEventListener('show.bs.modal', (event) => {
       const button = event.relatedTarget;
+      if (!button) return;
       const serviceId = button.getAttribute('data-service-id');
       const data = serviceDetails[serviceId];
+      if (!data) return;
 
-      if (data) {
-        document.getElementById('serviceModalTitle').textContent = data.title;
+      const detailTitle = document.getElementById('serviceModalTitle');
+      if (detailTitle) {
+        detailTitle.textContent = data.title;
         document.getElementById('serviceModalBadge').textContent = data.badge;
         document.getElementById('serviceModalSummary').textContent = data.summary;
         document.getElementById('serviceModalTech').textContent = data.technologies;
@@ -333,6 +336,24 @@ document.addEventListener('DOMContentLoaded', () => {
           li.innerHTML = `<i class="bi bi-check-circle-fill text-primary mt-1"></i> <span>${item}</span>`;
           featureList.appendChild(li);
         });
+      } else {
+        const modalLabel = document.getElementById('serviceModalLabel');
+        const modalBody = document.getElementById('serviceModalBody');
+        if (modalLabel) modalLabel.textContent = data.title;
+        if (modalBody) {
+          modalBody.innerHTML = `
+            <span class="badge bg-warning text-dark px-2 py-1 rounded-pill small fw-bold mb-2">${data.badge}</span>
+            <p class="lead text-dark fw-medium mb-3">${data.summary}</p>
+            <h6 class="fw-bold text-dark text-uppercase small mb-3">Key Capabilities &amp; Features</h6>
+            <ul class="list-unstyled mb-4">
+              ${data.features.map(item => `<li class="mb-2 d-flex align-items-start gap-2"><i class="bi bi-check-circle-fill text-primary mt-1"></i> <span>${item}</span></li>`).join('')}
+            </ul>
+            <div class="p-3 bg-light rounded-3">
+              <small class="text-muted d-block fw-bold mb-1">Technologies &amp; Standards:</small>
+              <span class="small font-monospace text-dark">${data.technologies}</span>
+            </div>
+          `;
+        }
       }
     });
   }

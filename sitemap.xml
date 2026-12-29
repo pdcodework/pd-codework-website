@@ -8,7 +8,7 @@
   <!-- 1. Home Page (Pan-India Agency Hub) -->
   <url>
     <loc>https://pdcodework.vercel.app/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -21,7 +21,7 @@
   <!-- 2. Services Page -->
   <url>
     <loc>https://pdcodework.vercel.app/services</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -34,7 +34,7 @@
   <!-- 3. Portfolio & Projects Page -->
   <url>
     <loc>https://pdcodework.vercel.app/projects</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -46,7 +46,7 @@
   <!-- 4. About Us Page -->
   <url>
     <loc>https://pdcodework.vercel.app/about</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -58,7 +58,7 @@
   <!-- 5. Contact & Consultation Page -->
   <url>
     <loc>https://pdcodework.vercel.app/contact</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
